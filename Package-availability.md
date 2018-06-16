@@ -16,4 +16,4 @@ BSD:
 - NetBSD: http://cvsweb.netbsd.org/bsdweb.cgi/pkgsrc/math/blitz++/
 
 Multi-platform:
-- Spack: https://github.com/spack/spack/tree/develop/var/spack/repos/builtin/packages/blitz
+- Spack: http://spack.readthedocs.io/en/latest/package_list.html#blitz
