@@ -18,10 +18,16 @@ Literature (for mentions of use of Blitz++ in other projects, see [Projects usin
   - Veldhuizen, T.L., Jernigan, M.E.:   
   "Will C++ be faster than Fortran?",   
   https://doi.org/10.1007/3-540-63827-X_43
+  - Veldhuizen, T.L.:   
+  "Scientific Computing: C++ Versus Fortran",   
+  http://www.drdobbs.com/cpp/scientific-computing-c-versus-fortran/184410315
 - 1998:
   - Veldhuizen, T.L.:   
   "Arrays in blitz++",   
    https://doi.org/10.1007/3-540-49372-7_24
+  - Veldhuizen, T.L., Gannon, D.:   
+  "Active libraries: Rethinking the roles of compilers and libraries",   
+  https://scholar.google.com/scholar?cluster=10442648752002312415
 - 1999:
   - Aubert, P.:   
   "How to enhance C++ numerical analysis classes with expressions templates using a dedicated library: meta::expr<T_emplate>"   
