@@ -1,0 +1,2 @@
+- Eigen Tensor module: http://eigen.tuxfamily.org/index.php?title=Tensor_support
+- Armadillo: http://arma.sourceforge.net/
