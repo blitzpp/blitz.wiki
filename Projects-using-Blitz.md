@@ -10,3 +10,4 @@ Projects using/supporting Blitz++:
 - fftw-blitz: https://github.com/dstahlke/fftw-blitz
 - gnuplot-iostream: https://github.com/dstahlke/gnuplot-iostream
 - ODIN/mitools: http://od1n.sourceforge.net/
+- blitzwave: https://github.com/oschulz/blitzwave
