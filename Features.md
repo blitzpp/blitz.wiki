@@ -16,6 +16,10 @@ Major features:
 ```
 ```
 
+- Operations on externally allocated memory (and dimension-ordering flexibility)
+```
+```
+
 - Reference counting (optionally thread-safe)
 ```
 ```
