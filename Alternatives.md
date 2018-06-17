@@ -11,6 +11,7 @@ A working assumption is to list here those open-source libraries/packages (or la
   - Armadillo: http://arma.sourceforge.net
   - [std::valarray](http://en.cppreference.com/w/cpp/numeric/valarray) with [std::gslice](http://en.cppreference.com/w/cpp/numeric/valarray/gslice)
   - Boost::MultiArray: https://www.boost.org/libs/multi_array/
+  - std::array_view (proposed): http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3851.pdf
 
 ### Python:
   - Pythran: https://pythran.readthedocs.io
