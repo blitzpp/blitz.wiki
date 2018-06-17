@@ -17,5 +17,8 @@ A working assumption is to list here those open-source libraries/packages (or la
   - Pythran: https://pythran.readthedocs.io
   - NumPyPy: https://bitbucket.org/pypy/numpy
 
+### Julia:
+  - https://docs.julialang.org/en/stable/manual/arrays/ (?)
+
 ### C#:
   - https://www.codeproject.com/Articles/3354/Efficient-Matrix-Programming-in-C
