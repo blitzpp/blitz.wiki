@@ -1,6 +1,41 @@
+THIS PAGE IS WORK IN PROGRESS (COMMENTS AND CONTRIBUTIONS MORE THAN WELCOME!)
+
 For comparison with other C++ array containters, see [Alternatives](https://github.com/blitzpp/blitz/wiki/Alternatives)
 
 Major features:
-0. Partial evaluation / lack of temporary objects with array arithmetics
 
-1. 
+- Partial evaluation / lack of temporary objects with loop-free array arithmetics:
+```
+```
+
+- Tensor notation:
+```
+```
+
+- Multi-dimensional indexing with single object
+```
+```
+
+- Reference counting (optionally thread-safe)
+```
+```
+
+- Array-expression-valued functions (incl. reference counting)
+```
+```
+
+- Elemental functions
+```
+```
+
+- Reductions, ternary-like operator
+```
+```
+
+- Vectorization
+```
+```
+
+- Boost.MPI and Boost.serialization support: 
+```
+```
