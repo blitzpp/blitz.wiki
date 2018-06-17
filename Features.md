@@ -1,4 +1,5 @@
 THIS PAGE IS WORK IN PROGRESS (COMMENTS AND CONTRIBUTIONS MORE THAN WELCOME!)
+WOULD BE GREAT TO COMPARE THE FEATURE LIST WITH OTHER PACKAGES 
 
 For comparison with other C++ array containters, see [Alternatives](https://github.com/blitzpp/blitz/wiki/Alternatives)
 
