@@ -56,3 +56,7 @@ Major features:
 - Boost.MPI and Boost.serialization support: 
 ```
 ```
+
+- Tau profiler integration:
+```
+```
