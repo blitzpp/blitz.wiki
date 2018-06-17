@@ -1,2 +1,20 @@
-- Eigen Tensor module: http://eigen.tuxfamily.org/index.php?title=Tensor_support
-- Armadillo: http://arma.sourceforge.net/
+Virtually any alternative to Blitz++ has - at the same time - common, missing and additional features when compared with Blitz++.   
+A working assumption is to list here those open-source libraries/packages (or language built-ins) that provide loop-free arithmetics and indexing for dynamically allocated multi-dimensional arrays without incurring creation of temporary arrays and without restoring to string-embedded or method-invocation notation
+(which is a small subset of functionalities of Blitz++ and alternatives alike, for further discussion see [Features](https://github.com/blitzpp/blitz/wiki/Features)) 
+
+
+### Fortran:
+  - built-in arrays
+
+### C++:
+  - Eigen Tensor module: http://eigen.tuxfamily.org/index.php?title=Tensor_support
+  - Armadillo: http://arma.sourceforge.net
+  - [std::valarray](http://en.cppreference.com/w/cpp/numeric/valarray) with [std::gslice](http://en.cppreference.com/w/cpp/numeric/valarray/gslice)
+  - Boost::MultiArray: https://www.boost.org/libs/multi_array/
+
+### Python:
+  - Pythran: https://pythran.readthedocs.io
+  - NumPyPy: https://bitbucket.org/pypy/numpy
+
+### C#:
+  - https://www.codeproject.com/Articles/3354/Efficient-Matrix-Programming-in-C
