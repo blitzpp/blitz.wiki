@@ -12,7 +12,15 @@ Major features:
 ```
 ```
 
-- Multi-dimensional indexing with single object
+- Initialisation:
+```
+```
+
+- Multi-dimensional indexing with ints and Ranges
+```
+```
+
+- Multi-dimensional indexing with single object (RectDomain) + rationale for overloading
 ```
 ```
 
@@ -29,6 +37,10 @@ Major features:
 ```
 
 - Elemental functions
+```
+```
+
+- Stencils
 ```
 ```
 
