@@ -8,6 +8,7 @@ A working assumption is to list here those open-source libraries/packages (or la
 
 ### C++:
   - Eigen Tensor module: http://eigen.tuxfamily.org/index.php?title=Tensor_support
+  - xtensor: http://quantstack.net/xtensor.html
   - Armadillo: http://arma.sourceforge.net
   - [std::valarray](http://en.cppreference.com/w/cpp/numeric/valarray) with [std::gslice](http://en.cppreference.com/w/cpp/numeric/valarray/gslice)
   - Boost::MultiArray: https://www.boost.org/libs/multi_array/
