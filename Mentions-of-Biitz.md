@@ -11,6 +11,9 @@ Literature (for mentions of use of Blitz++ in other projects, see [Projects usin
   - Robinson, A.D., Dubois, P.F.:   
   "C++ gets faster for scientific computing",   
   https://doi.org/10.1063/1.4822473
+  - Veldhuizen, T.L., Ponnambalam, K.:    
+  "Linear algebra with C++ template metaprograms"    
+  http://collaboration.cmc.ec.gc.ca/science/rpn/biblio/ddj/Website/articles/DDJ/1996/9608/9608d/9608d.htm
 - 1997:
   - Cary, J.R., Shasharinaa, S.G., Cummings, J.C., Reynders, J.V.W., Hinkerc, P.J.:   
   "Comparison of C++ and Fortran 90 for object-oriented scientific programming",   
