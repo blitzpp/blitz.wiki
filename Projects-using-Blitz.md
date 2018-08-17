@@ -14,3 +14,5 @@ Projects using/supporting Blitz++:
 - Afterlive: https://doi.org/10.1016/j.cpc.2018.04.014
 - Dr. Jekyll: https://www.duo.uio.no/bitstream/handle/10852/8764/1/thesis-finished.pdf
 - Fortransformers: https://github.com/tobias-loew/Fortransformers
+
+Your project missing? Please let us know!
