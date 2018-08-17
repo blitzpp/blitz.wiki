@@ -5,6 +5,10 @@ For comparison with other C++ array containters, see [Alternatives](https://gith
 
 Major features:
 
+- Multi-dimensional (up to 11) matrix/array/tensor containers
+```
+```
+
 - Partial evaluation / lack of temporary objects with loop-free array arithmetics:
 ```
 ```
@@ -13,15 +17,23 @@ Major features:
 ```
 ```
 
+- Arbitrary ordering including C-style and Fortran-style
+```
+```
+
+- Boundary checks in debug mode
+```
+```
+
 - Initialisation:
 ```
 ```
 
-- Multi-dimensional indexing with ints and Ranges
+- Multi-dimensional indexing/slicing with ints and Ranges
 ```
 ```
 
-- Multi-dimensional indexing with single object (RectDomain) + rationale for overloading
+- Multi-dimensional indexing/slicing with single object (RectDomain) + rationale for overloading
 ```
 ```
 
@@ -46,6 +58,10 @@ Major features:
 ```
 
 - Reductions, ternary-like operator
+```
+```
+
+- Random Number Generators
 ```
 ```
 
