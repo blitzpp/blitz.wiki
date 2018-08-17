@@ -7,6 +7,7 @@ Literature (for mentions of use of Blitz++ in other projects, see [Projects usin
   - Veldhuizen, T.L.:   
   "Expression Templates",   
   https://scholar.google.com/scholar?cluster=14499024851126458374
+  (reprinted in the "C++ Gems: Programming Pearls from The C++ Report" book)
   - Myers, N.C.:    
   "Traits: a new and useful template technique"    
   http://www.cantrip.org/traits.html
