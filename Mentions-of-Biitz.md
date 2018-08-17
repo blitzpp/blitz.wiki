@@ -7,6 +7,9 @@ Literature (for mentions of use of Blitz++ in other projects, see [Projects usin
   - Veldhuizen, T.L.:   
   "Expression Templates",   
   https://scholar.google.com/scholar?cluster=14499024851126458374
+  - Myers, N.C.:    
+  "Traits: a new and useful template technique"    
+  http://www.cantrip.org/traits.html
 - 1996:
   - Robinson, A.D., Dubois, P.F.:   
   "C++ gets faster for scientific computing",   
