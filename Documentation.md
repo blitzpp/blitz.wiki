@@ -1,1 +1,0 @@
-- Blitz++ 0.9 docs in pdf: http://blitz.sourceforge.net/resources/blitz-0.9.pdf
