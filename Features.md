@@ -29,8 +29,40 @@ $ ./a.out
 <!---out-->
 
 - Initialisation:
+<!---src-->
+```c++
+#include <blitz/array.h>
+
+int main()
+{
+  blitz::Array<double,2> a(2,2), b(4,4);
+  a = 0;
+  b = 1, 0, 0, 0,
+      0, 1, 0, 0,
+      0, 0, 1, 0,
+      0, 0, 0, 1;
+  std::cout << a << b;
+}
 ```
+<!---src-->
+<!---cmd-->
 ```
+$ g++ example.cpp
+$ ./a.out
+```
+<!---cmd-->
+<!---out-->
+```
+(0,1) x (0,1)
+[ 0 0 
+  0 0 ]
+(0,3) x (0,3)
+[ 1 0 0 0 
+  0 1 0 0 
+  0 0 1 0 
+  0 0 0 1 ]
+```
+<!---out-->
 
 - Partial evaluation / lack of temporary objects with loop-free array arithmetics:
 ```
