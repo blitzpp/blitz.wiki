@@ -5,7 +5,30 @@ For comparison with other C++ array containters, see [Alternatives](https://gith
 
 Major features:
 
-- Multi-dimensional (up to 11) matrix/array/tensor containers
+- Header-only multi-dimensional (up to 11) matrix/array/tensor containers
+<!---src-->
+```c++
+#include <blitz/array.h>
+
+int main()
+{
+  blitz::Array<int, 1> intvec(10);
+  blitz::Array<bool, 2> binmtx(10,10);
+  blitz::Array<double, 3> dblarr(32,64,128);
+  blitz::Array<float, 11> ftensor(3,3,3,3,3,3,3,3,3,3,3);
+}
+```
+<!---src-->
+<!---cmd-->
+```
+$ g++ example.cpp
+$ ./a.out 
+```
+<!---cmd-->
+<!---out-->
+<!---out-->
+
+- Initialisation:
 ```
 ```
 
@@ -25,9 +48,6 @@ Major features:
 ```
 ```
 
-- Initialisation:
-```
-```
 
 - Multi-dimensional indexing/slicing with ints and Ranges
 ```
