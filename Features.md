@@ -321,14 +321,41 @@ Aborted
 
 <!---src-->
 ```c++
+#include <blitz/array.h>                                                    
+
+struct func                                                                 
+{                                                                           
+  float a = .25, b = .1;                                                    
+
+  float operator()(float x) const                                           
+  {                                                                         
+    return a * x + b;                                                       
+  }                                                                         
+
+  BZ_DECLARE_FUNCTOR(func);                                                 
+};                                                                          
+
+int main()                                                                  
+{                                                                           
+  blitz::Array<float, 1> psi(10), x(10);                                    
+
+  x = blitz::tensor::i;                                                     
+  psi = func()(x);
+
+  std::cout << psi;
+}
 ```
 <!---src-->
 <!---cmd-->
 ```
+$ g++ -lblitz -std=c++11 test.cpp
+$ ./a.out
 ```
 <!---cmd-->
 <!---out-->
 ```
+(0,9)
+[ 0.1 0.35 0.6 0.85 1.1 1.35 1.6 1.85 2.1 2.35 ]
 ```
 <!---out-->
 </p>
