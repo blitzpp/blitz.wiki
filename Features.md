@@ -3,7 +3,10 @@ WOULD BE GREAT TO COMPARE THE FEATURE LIST WITH OTHER PACKAGES
 
 Major features:
 
-- Header-only multi-dimensional (up to 11) matrix/array/tensor containers
+<details>
+<summary>Header-only multi-dimensional (up to 11) matrix/array/tensor containers</summary>
+<p>
+
 <!---src-->
 ```c++
 #include <blitz/array.h>
@@ -25,8 +28,13 @@ $ ./a.out
 <!---cmd-->
 <!---out-->
 <!---out-->
+</p>
+</details>
 
-- Initialisation (single value or comma-delimited list of values):
+<details>
+<summary>Initialisation (single value or comma-delimited list of values):</summary>
+<p>
+
 <!---src-->
 ```c++
 #include <blitz/array.h>
@@ -61,8 +69,13 @@ $ ./a.out
   0 0 0 1 ]
 ```
 <!---out-->
+</p>
+</details>
 
-- Tensor notation (using blitz::tensor namespace members requires linking with lblitz):
+<details>
+<summary>Tensor notation (using blitz::tensor namespace members requires linking with lblitz):</summary>
+<p>
+
 <!---src-->
 ```c++
 #include <blitz/array.h>                                                    
@@ -93,8 +106,13 @@ $ ./a.out
   3 3.16228 3.60555 4.24264 ]
 ```
 <!---out-->
+</p>
+</details>
 
-- Partial evaluation / lack of temporary objects with loop-free array arithmetics:
+<details>
+<summary>(TODO) Partial evaluation / lack of temporary objects with loop-free array arithmetics:</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -107,8 +125,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Arbitrary ordering including C-style and Fortran-style
+<details>
+<summary>(TODO) Arbitrary ordering including C-style and Fortran-style</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -121,8 +144,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Boundary checks in debug mode
+<details>
+<summary>(TODO) Boundary checks in debug mode</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -135,9 +163,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
+<details>
+<summary>(TODO) Multi-dimensional indexing/slicing with ints and Ranges</summary>
+<p>
 
-- Multi-dimensional indexing/slicing with ints and Ranges
 <!---src-->
 ```c++
 ```
@@ -150,8 +182,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Multi-dimensional indexing/slicing with single object (RectDomain) + rationale for overloading
+<details>
+<summary>(TODO) Multi-dimensional indexing/slicing with single object (RectDomain) + rationale for overloading</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -164,8 +201,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Operations on externally allocated memory (and dimension-ordering flexibility)
+<details>
+<summary>(TODO) Operations on externally allocated memory (and dimension-ordering flexibility)</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -178,8 +220,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Reference counting (optionally thread-safe)
+<details>
+<summary>(TODO) Reference counting (optionally thread-safe)</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -192,8 +239,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Array-expression-valued functions (incl. reference counting)
+<details>
+<summary>(TODO) Array-expression-valued functions (incl. reference counting)</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -206,8 +258,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Elemental functions
+<details>
+<summary>(TODO) Elemental functions</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -220,8 +277,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Stencils
+<details>
+<summary>(TODO) Stencils</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -234,8 +296,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Reductions, ternary-like operator
+<details>
+<summary>(TODO) Reductions, ternary-like operator</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -248,8 +315,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Random Number Generators
+<details>
+<summary>(TODO) Random Number Generators</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -262,8 +334,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Vectorization
+<details>
+<summary>(TODO) Vectorization</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -276,8 +353,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Boost.MPI and Boost.serialization support: 
+<details>
+<summary>(TODO) Boost.MPI and Boost.serialization support</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -290,8 +372,13 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
 
-- Tau profiler integration:
+<details>
+<summary>(TODO) Tau profiler integration</summary>
+<p>
+
 <!---src-->
 ```c++
 ```
@@ -304,3 +391,5 @@ $ ./a.out
 ```
 ```
 <!---out-->
+</p>
+</details>
