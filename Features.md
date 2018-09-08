@@ -316,7 +316,7 @@ Aborted
 </details>
 
 <details>
-<summary>(TODO) Elemental functions</summary>
+<summary>Elemental functions</summary>
 <p>
 
 <!---src-->
