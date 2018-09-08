@@ -32,7 +32,7 @@ $ ./a.out
 </details>
 
 <details>
-<summary>Initialisation (single value or comma-delimited list of values):</summary>
+<summary>Initialisation with single value or comma-delimited list of values:</summary>
 <p>
 
 <!---src-->
@@ -73,6 +73,25 @@ $ ./a.out
 </details>
 
 <details>
+<summary>(TODO) Initialisation from an expression:</summary>
+<p>
+
+<!---src-->
+```c++
+```
+<!---src-->
+<!---cmd-->
+```
+```
+<!---cmd-->
+<!---out-->
+```
+```
+<!---out-->
+</p>
+</details>
+
+<details>
 <summary>Tensor notation (using blitz::tensor namespace members requires linking with lblitz):</summary>
 <p>
 
@@ -104,6 +123,25 @@ $ ./a.out
   1 1.41421 2.23607 3.16228 
   2 2.23607 2.82843 3.60555 
   3 3.16228 3.60555 4.24264 ]
+```
+<!---out-->
+</p>
+</details>
+
+<details>
+<summary>(TODO) Shared views of another array's data:</summary>
+<p>
+
+<!---src-->
+```c++
+```
+<!---src-->
+<!---cmd-->
+```
+```
+<!---cmd-->
+<!---out-->
+```
 ```
 <!---out-->
 </p>
