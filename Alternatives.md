@@ -10,6 +10,7 @@ A working assumption is to list here those open-source libraries/packages (or la
   - Eigen Tensor module: http://eigen.tuxfamily.org/index.php?title=Tensor_support
   - xtensor: http://quantstack.net/xtensor.html
   - Armadillo: http://arma.sourceforge.net
+  - libdynd: http://libdynd.org
   - [std::valarray](http://en.cppreference.com/w/cpp/numeric/valarray) with [std::gslice](http://en.cppreference.com/w/cpp/numeric/valarray/gslice)
   - Boost::MultiArray: https://www.boost.org/libs/multi_array/
   - std::array_view (proposed): http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3851.pdf
