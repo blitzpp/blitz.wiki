@@ -1,8 +1,6 @@
 THIS PAGE IS WORK IN PROGRESS (COMMENTS AND CONTRIBUTIONS MORE THAN WELCOME!)
 WOULD BE GREAT TO COMPARE THE FEATURE LIST WITH OTHER PACKAGES 
 
-For comparison with other C++ array containters, see [Alternatives](https://github.com/blitzpp/blitz/wiki/Alternatives)
-
 Major features:
 
 - Header-only multi-dimensional (up to 11) matrix/array/tensor containers
@@ -82,7 +80,7 @@ int main()
 <!---src-->
 <!---cmd-->
 ```
-$ g++ -lblitz test.cpp
+$ g++ -lblitz example.cpp
 $ ./a.out
 ```
 <!---cmd-->
