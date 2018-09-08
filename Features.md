@@ -32,7 +32,7 @@ $ ./a.out
 </details>
 
 <details>
-<summary>Initialisation with single value or comma-delimited list of values:</summary>
+<summary>Initialisation with single value or comma-delimited list of values</summary>
 <p>
 
 <!---src-->
@@ -73,7 +73,7 @@ $ ./a.out
 </details>
 
 <details>
-<summary>(TODO) Initialisation from an expression:</summary>
+<summary>(TODO) Initialisation from an expression</summary>
 <p>
 
 <!---src-->
@@ -92,7 +92,7 @@ $ ./a.out
 </details>
 
 <details>
-<summary>Tensor notation (using blitz::tensor namespace members requires linking with lblitz):</summary>
+<summary>Tensor notation (using blitz::tensor namespace members requires linking with lblitz)</summary>
 <p>
 
 <!---src-->
@@ -129,7 +129,7 @@ $ ./a.out
 </details>
 
 <details>
-<summary>(TODO) Shared views of another array's data:</summary>
+<summary>(TODO) Shared views of another array's data</summary>
 <p>
 
 <!---src-->
@@ -148,7 +148,7 @@ $ ./a.out
 </details>
 
 <details>
-<summary>(TODO) Partial evaluation / lack of temporary objects with loop-free array arithmetics:</summary>
+<summary>(TODO) Partial evaluation / lack of temporary objects with loop-free array arithmetics</summary>
 <p>
 
 <!---src-->
@@ -186,19 +186,35 @@ $ ./a.out
 </details>
 
 <details>
-<summary>(TODO) Boundary checks in debug mode</summary>
+<summary>Boundary checks in debug mode (requires linking with lblitz)</summary>
 <p>
 
 <!---src-->
 ```c++
+#include <blitz/array.h>
+
+int main()
+{
+  blitz::Array<float, 2> A(4,4);
+  A(4,4) = 1.0;
+}
 ```
 <!---src-->
 <!---cmd-->
 ```
+$ g++ -DBZ_DEBUG -lblitz example.cpp
+$ ./a.out
 ```
 <!---cmd-->
 <!---out-->
 ```
+[Blitz++] Precondition failure: Module /usr/local/include/blitz/array-impl.h line 1338
+Array index out of range: (4, 4)
+Lower bounds: (0,0)
+Length:       (4,4)
+
+a.out: /usr/local/include/blitz/array-impl.h:1338: bool blitz::Array<P_numtype, N_rank>::assertInRange(int, int) const [with P_numtype = float; int N_rank = 2]: Assertion `0' failed.
+Aborted
 ```
 <!---out-->
 </p>
