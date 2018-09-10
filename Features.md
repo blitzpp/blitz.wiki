@@ -348,7 +348,7 @@ int main()
 <!---src-->
 <!---cmd-->
 ```
-$ g++ -lblitz -std=c++11 test.cpp
+$ g++ -lblitz -std=c++11 example.cpp
 $ ./a.out
 ```
 <!---cmd-->
