@@ -15,6 +15,7 @@ A working assumption is to list here those open-source libraries/packages (or la
   - Boost::MultiArray: https://www.boost.org/libs/multi_array/
   - std::array_view (proposed): http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3851.pdf
   - std::mdspan (proposed): http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0009r6.html
+  - Fastor: https://github.com/romeric/Fastor
 
 ### Python:
   - Pythran: https://pythran.readthedocs.io
