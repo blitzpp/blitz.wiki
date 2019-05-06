@@ -1,6 +1,6 @@
 ### Contributors:
 - The core of the Blitz++ library was written by Todd Veldhuizen.
-- Julian Cummings has effectively been the primary maintainer of Blitz for many year.
+- Julian Cummings has effectively been the primary maintainer of Blitz for many years.
 - Patrick Guio has contributed substantial support and maintenance work on blitz.
 - Allan Stokes has done a lot of work on the Intel C++ port of Blitz++, and has contributed random numbers code.
 - Sameer Shende (University of Oregon) has helped integrate Blitz++ and the Tau portable profiling tools
@@ -8,6 +8,8 @@
 - John W. Eaton (U. of Wisconsin-Madison) helped a lot with integrating autoconf and configure into Blitz++.
 - Mark Mitchell did a lot of work to get Blitz++ compiling under EGCS. Mark implemented member templates, partial ordering and partial specialization, which were critical missing features. Jason Merrill has also done a lot of work on the egcs templates implementation and fixing Blitz-related bugs.
 - The folks at Kuck and Associates Inc. (particularly Arch Robison) have been a big help, providing free access to their compiler and rapid response to problems.
+- Elisabeth Fischer led the migration of Blitz++ development from SourceForge to github.
+- Theodore Papadopoulo equipped Blitz++ with CMake build scripts.
 
 ### Supporters:
 - The Blitz++ project started at the Vision and Image Processing Lab in the Dept. of Systems Design Engineering at the University of Waterloo (Canada). Many thanks to Ed Jernigan and the VIP group for hosting the Blitz++ web pages and project.
