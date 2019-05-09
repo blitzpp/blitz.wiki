@@ -208,12 +208,12 @@ $ ./a.out
 <!---cmd-->
 <!---out-->
 ```
-[Blitz++] Precondition failure: Module /usr/local/include/blitz/array-impl.h line 1338
+[Blitz++] Precondition failure: Module /usr/include/blitz/array-impl.h line 1338
 Array index out of range: (4, 4)
 Lower bounds: (0,0)
 Length:       (4,4)
 
-a.out: /usr/local/include/blitz/array-impl.h:1338: bool blitz::Array<P_numtype, N_rank>::assertInRange(int, int) const [with P_numtype = float; int N_rank = 2]: Assertion `0' failed.
+a.out: /usr/include/blitz/array-impl.h:1338: bool blitz::Array<P_numtype, N_rank>::assertInRange(int, int) const [with P_numtype = float; int N_rank = 2]: Assertion `0' failed.
 Aborted
 ```
 <!---out-->
