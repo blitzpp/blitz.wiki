@@ -15,5 +15,8 @@ BSD:
 - FreeBSD: https://www.freshports.org/devel/blitz/
 - NetBSD: http://cvsweb.netbsd.org/bsdweb.cgi/pkgsrc/math/blitz++/
 
+Windows:
+- vcpkg: https://github.com/microsoft/vcpkg/tree/master/ports/blitz
+
 Multi-platform:
 - Spack: http://spack.readthedocs.io/en/latest/package_list.html#blitz
