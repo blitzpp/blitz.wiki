@@ -17,6 +17,7 @@ A working assumption is to list here those open-source libraries/packages (or la
   - std::mdspan (proposed): http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0009r6.html
   - Fastor: https://github.com/romeric/Fastor
   - FTensor: http://www.wlandry.net/Projects/FTensor
+  - Adept: http://www.met.reading.ac.uk/clouds/adept/
 
 ### Python:
   - Pythran: https://pythran.readthedocs.io
