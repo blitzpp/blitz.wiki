@@ -93,3 +93,8 @@ Literature (for mentions of use of Blitz++ in other projects, see [Projects usin
   - Harrison, A.P., Joseph, D.:   
   "Numeric tensor framework: Exploiting and extending Einstein notation",    
   https://doi.org/10.1016/j.jocs.2016.05.004
+- 2020:
+  - Hogan 2020:   
+  "What is the optimum design of a C++ numerical array library
+for large-scale scientific applications?",  
+  http://www.met.reading.ac.uk/clouds/cpp_arrays/
