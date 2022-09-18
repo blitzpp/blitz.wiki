@@ -20,6 +20,7 @@ A working assumption is to list here those open-source libraries/packages (or la
   - Adept: http://www.met.reading.ac.uk/clouds/adept/
 
 ### Python:
+  - Bob.Blitz, *interface Blitz++ with Numpy Arrays*: https://www.idiap.ch/software/bob/docs/bob/bob.blitz/v2.0.22/index.html
   - Pythran: https://pythran.readthedocs.io
   - NumPyPy: https://bitbucket.org/pypy/numpy
 
